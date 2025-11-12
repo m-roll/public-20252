@@ -1,5 +1,5 @@
 {
-  "name": "claude_code_auth",
+  "name": "claude_code_auth_github",
   "srcDir": "src",
   "platformVersion": "2025.2"
 }
